@@ -2,66 +2,111 @@
 <h1 align="center">Anastasis Drougas</h1>
 
 <p align="center">
- <img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right"/>
-</p>
-<legend align="left"><h3> About Me</h3></legend>
- <em>
-I'm an <strong>Informatics and Telematics student </strong> at <strong>Harokopio University of Athens</strong>. passionate about DevOps, MLOps, Cloud Computing, Machine Learning and AI, I am currently:</p>
-  </em> 
-
-<em>
-  <ul>
-    <li>Exploring Machine Learning, Deep Learning, and Computer Vision.</li>
-    <li>Learning about Software engineering, DevOps, and CI/CD automation.</li>
-    <li>Building projects and learning by experimenting with new technologies.</li>
-  </ul>
-</em>
-
-<div align= "center">
- <b><i>Technologies & Tools</i></b> 
-</div>
-
-<br>
-  
-<p style="display: inline-block;" align="center">
-   <kbd>
-    <kbd>Back-end</kbd>
-    <br>
-    <br>
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" />
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"/> 
-    <img width="30px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"/>
-    <img width="30px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"/>
-  </kbd>
-  <kbd>
-    <kbd>Front-end</kbd>
-    <br>
-    <br>
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" /> 
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" /> 
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-  </kbd>
-  <kbd>
-    <kbd>Tools & Platforms</kbd>
-    <br>
-    <br>
-    <img width="30px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg"/>
-    <img width="30px" src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg"/> 
-    <img width="30px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" />
-    <img width="30px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg"/>
-  </kbd>
-  <br>
-</div>
+  <img
+    alt="Night Coding"
+    src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif"
+    align="right"
+    width="350"
+  />
 </p>
 
-<div align= "center">
-<b><i>Connect With Me</i></b>
-</div>
+<h3 align="left">About Me</h3>
+
+<p>
+  Informatics and Telematics student at
+  <strong>Harokopio University of Athens</strong>, focused on
+  <strong>Software Engineering, Cloud Computing, and AI-driven systems</strong>.
+</p>
+
+
+<p>
+  My interests focus on <strong>DevOps and Cloud Computing</strong>,
+  with an emphasis on building, automating, and maintaining scalable
+  software systems. I am also passionate about
+  <strong>Machine Learning and Computer Vision</strong>, exploring
+  how AI can be integrated into real-world applications.
+</p>
+
+
+<p>
+  Currently expanding my knowledge in:
+</p>
+
+<ul>
+  <li>Backend development and software architecture.</li>
+  <li>Cloud infrastructure, DevOps, and distributed systems.</li>
+  <li>Machine Learning, Deep Learning, and Computer Vision.</li>
+</ul>
 
 <br>
+
+<h2 align="center">Technologies &amp; Tools</h2>
 
 <p align="center">
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=tasosdrougas13@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/anastasios-drougas-b79a262a6/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
+  <sub>The stack I use to design, build, and ship projects</sub>
+</p>
 
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <h4>Backend Development</h4>
+      <img src="https://skillicons.dev/icons?i=c,cpp,java,spring,flask&theme=dark" height="44" alt="Backend technologies"/>
+      <br><br>
+      <sub>C &middot; C++ &middot; Java &middot; Spring &middot; Flask</sub>
+    </td>
+    <td align="center" width="50%">
+      <h4>Frontend Development</h4>
+      <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" height="44" alt="Frontend technologies"/>
+      <br><br>
+      <sub>HTML &middot; CSS &middot; JavaScript</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h4>Databases &amp; Storage</h4>
+      <img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="44" alt="PostgreSQL"/>
+      &nbsp;
+      <img src="https://cdn.simpleicons.org/qdrant/DC244C" height="44" alt="Qdrant"/>
+      <br><br>
+      <sub>PostgreSQL &middot; Qdrant</sub>
+    </td>
+    <td align="center">
+      <h4>Cloud &amp; Infrastructure</h4>
+      <img src="https://skillicons.dev/icons?i=docker,linux&theme=dark" height="44" alt="Cloud technologies"/>
+      <br><br>
+      <sub>Docker &middot; Linux</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h4>Tools &amp; Version Control</h4>
+      <img src="https://skillicons.dev/icons?i=git,github,gitlab&theme=dark" height="44" alt="Version control"/>
+      <br><br>
+      <sub>Git &middot; GitHub &middot; GitLab</sub>
+    </td>
+    <td align="center">
+      <h4>Scripting</h4>
+      <img src="https://skillicons.dev/icons?i=python,bash&theme=dark" height="44" alt="Scripting"/>
+      <br><br>
+      <sub>Python &middot; Bash</sub>
+    </td>
+  </tr>
+</table>
 
+<br>
+
+<h2 align="center">Connect With Me</h2>
+
+<p align="center">
+  <sub>Open to collaborations, internships, and interesting conversations</sub>
+</p>
+
+<p align="center">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=tasosdrougas13@gmail.com">
+    <img src="https://img.shields.io/badge/Email-tasosdrougas13@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/anastasios-drougas-b79a262a6/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Anastasios%20Drougas-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
