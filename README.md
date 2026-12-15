@@ -1,14 +1,14 @@
 
 <h1 align="center">Anastasis Drougas</h1>
 
-<p align="center">
+<!-- <p align="center">
   <img
     alt="Night Coding"
     src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif"
     align="right"
     width="350"
   />
-</p>
+</p> -->
 
 <h3 align="left">About Me</h3>
 
