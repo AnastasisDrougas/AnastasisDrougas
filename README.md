@@ -40,6 +40,7 @@
 
 <br>
 
+
 <h2 align="center">Technologies &amp; Tools</h2>
 
 <p align="center">
@@ -49,20 +50,12 @@
 <table align="center">
   <tr>
     <td align="center" width="50%">
-      <h4>Backend Development</h4>
-      <img src="https://skillicons.dev/icons?i=c,cpp,java,spring,flask&theme=dark" height="44" alt="Backend technologies"/>
+      <h4>Backend &amp; APIs</h4>
+      <img src="https://skillicons.dev/icons?i=java,spring,flask&theme=dark" height="44" alt="Backend technologies"/>
       <br><br>
-      <sub>C &middot; C++ &middot; Java &middot; Spring &middot; Flask</sub>
+      <sub>Java &middot; Spring Boot &middot; Flask</sub>
     </td>
     <td align="center" width="50%">
-      <h4>Frontend Development</h4>
-      <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" height="44" alt="Frontend technologies"/>
-      <br><br>
-      <sub>HTML &middot; CSS &middot; JavaScript</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
       <h4>Databases &amp; Storage</h4>
       <img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="44" alt="PostgreSQL"/>
       &nbsp;
@@ -70,25 +63,35 @@
       <br><br>
       <sub>PostgreSQL &middot; Qdrant</sub>
     </td>
+  </tr>
+
+  <tr>
     <td align="center">
-      <h4>Cloud &amp; Infrastructure</h4>
-      <img src="https://skillicons.dev/icons?i=docker,linux&theme=dark" height="44" alt="Cloud technologies"/>
+      <h4>Languages &amp; Scripting</h4>
+      <img src="https://skillicons.dev/icons?i=c,cpp,python,bash&theme=dark" height="44" alt="Programming languages"/>
+      <br><br>
+      <sub>C &middot; C++ &middot; Python &middot; Bash</sub>
+    </td>
+    <td align="center">
+      <h4>DevOps &amp; Infrastructure</h4>
+      <img src="https://skillicons.dev/icons?i=docker,linux&theme=dark" height="44" alt="Infrastructure technologies"/>
       <br><br>
       <sub>Docker &middot; Linux</sub>
     </td>
   </tr>
+
   <tr>
     <td align="center">
-      <h4>Tools &amp; Version Control</h4>
+      <h4>Frontend Development</h4>
+      <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" height="44" alt="Frontend technologies"/>
+      <br><br>
+      <sub>HTML &middot; CSS &middot; JavaScript</sub>
+    </td>
+    <td align="center">
+      <h4>Version Control</h4>
       <img src="https://skillicons.dev/icons?i=git,github,gitlab&theme=dark" height="44" alt="Version control"/>
       <br><br>
       <sub>Git &middot; GitHub &middot; GitLab</sub>
-    </td>
-    <td align="center">
-      <h4>Scripting</h4>
-      <img src="https://skillicons.dev/icons?i=python,bash&theme=dark" height="44" alt="Scripting"/>
-      <br><br>
-      <sub>Python &middot; Bash</sub>
     </td>
   </tr>
 </table>
