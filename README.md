@@ -51,9 +51,9 @@
   <tr>
     <td align="center" width="50%">
       <h4>Backend &amp; APIs</h4>
-      <img src="https://skillicons.dev/icons?i=java,spring,flask&theme=dark" height="44" alt="Backend technologies"/>
+      <img src="https://skillicons.dev/icons?i=java,spring&theme=dark" height="44" alt="Backend technologies"/>
       <br><br>
-      <sub>Java &middot; Spring Boot &middot; Flask</sub>
+      <sub>Java &middot; Spring Boot</sub>
     </td>
     <td align="center" width="50%">
       <h4>Databases &amp; Storage</h4>
