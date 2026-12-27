@@ -1,4 +1,3 @@
-
 <h1 align="center">Anastasis Drougas</h1>
 
 <!-- <p align="center">
@@ -59,9 +58,11 @@
       <h4>Databases &amp; Storage</h4>
       <img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="44" alt="PostgreSQL"/>
       &nbsp;
+      <img src="https://cdn.simpleicons.org/mariadb/C0765A" height="44" alt="MariaDB"/>
+      &nbsp;
       <img src="https://cdn.simpleicons.org/qdrant/DC244C" height="44" alt="Qdrant"/>
       <br><br>
-      <sub>PostgreSQL &middot; Qdrant</sub>
+      <sub>PostgreSQL &middot; MariaDB &middot; Qdrant</sub>
     </td>
   </tr>
 
@@ -83,9 +84,9 @@
   <tr>
     <td align="center">
       <h4>Frontend Development</h4>
-      <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" height="44" alt="Frontend technologies"/>
+      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark" height="44" alt="Frontend technologies"/>
       <br><br>
-      <sub>HTML &middot; CSS &middot; JavaScript</sub>
+      <sub>HTML &middot; CSS &middot; JavaScript &middot; TypeScript &middot; React</sub>
     </td>
     <td align="center">
       <h4>Version Control</h4>
