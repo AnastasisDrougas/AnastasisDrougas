@@ -50,9 +50,9 @@
   <tr>
     <td align="center" width="50%">
       <h4>Backend &amp; APIs</h4>
-      <img src="https://skillicons.dev/icons?i=java,spring&theme=dark" height="44" alt="Backend technologies"/>
+      <img src="https://skillicons.dev/icons?i=java,spring,rabbitmq,kafka&theme=dark" height="44" alt="Backend technologies"/>
       <br><br>
-      <sub>Java &middot; Spring Boot</sub>
+      <sub>Java &middot; Spring Boot &middot; RabbitMQ &middot; Kafka</sub>
     </td>
     <td align="center" width="50%">
       <h4>Databases &amp; Storage</h4>
