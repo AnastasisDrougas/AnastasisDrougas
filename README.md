@@ -117,12 +117,12 @@
   </tr>
 
   <tr>
-    <td align="center">
-      <h4>Frontend Development</h4>
-      <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" height="44" alt="Frontend technologies"/>
-      <br><br>
-      <sub>HTML &middot; CSS &middot; JavaScript</sub>
-    </td>
+   <td align="center">
+  <h4>Frontend Development</h4>
+  <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" height="44" alt="Frontend technologies"/>
+  <br><br>
+  <sub>HTML &middot; CSS &middot; JavaScript</sub>
+</td>
     <td align="center">
       <h4>Version Control</h4>
       <img src="https://skillicons.dev/icons?i=git,github,gitlab&theme=dark" height="44" alt="Version control"/>
